@@ -1,0 +1,84 @@
+# Publication lists rendered by _includes/publications.md.
+#
+# Fields per entry (all optional except title):
+#   title             paper title
+#   authors           author list, HTML allowed
+#   conference_short  short venue name shown as a badge
+#   conference        full venue text, month and year (also used for journals), HTML allowed;
+#                     months use the same form as the Education list in index.md (e.g. Sep 2025)
+#   summary           one-sentence summary shown under the venue line
+#                     (same text as \pubsummary in cv_latex/sections/publications.tex)
+#   doi               DOI without the https://doi.org/ prefix, rendered as a button
+#   image             teaser image path, e.g. ./assets/img/paper.png
+#   pdf, code, page, bibtex   URLs, each rendered as a button
+#   notes             short highlighted remark, e.g. "Oral Presentation"
+#   others            raw HTML appended to the button row
+
+journal:
+
+  - title: "MLXOps4Medic: A Service Framework for Machine Learning and Explainability Operations in Medical Imaging AI Development"
+    authors: "<strong>Huang, J.</strong>, &amp; Liu, Y."
+    conference_short: IEEE Access
+    conference: "IEEE Access, 13, 158149-158169, <strong>Sep 2025</strong>."
+    summary: "Proposes a microservice-based MLXOps framework that orchestrates training, evaluation, XAI explanation, and XAI evaluation tasks for medical imaging AI, with a provenance network for workflow tracing; case studies show about 72.55% less operational overhead."
+    doi: 10.1109/ACCESS.2025.3606838
+
+  - title: "Assessment of Software Vulnerability Contributing Factors by Model-Agnostic Explainable AI"
+    authors: "Li, D., Liu, Y., &amp; <strong>Huang, J.</strong>"
+    conference_short: MAKE
+    conference: "Machine Learning and Knowledge Extraction, 6, 1087-1113, <strong>May 2024</strong>."
+    summary: "A model-agnostic, language-neutral XAI framework that ranks 40 syntactic constructs for the top 20 CWE types in Java and C++; the explanations reach 78% Top-1 to 89% Top-5 similarity with expert-defined CWE relations."
+    doi: 10.3390/make6020050
+
+  - title: "An Open API Architecture to Discover the Trustworthy Explanation of Cloud AI Services"
+    authors: "Wang, Z., Liu, Y., &amp; <strong>Huang, J.</strong>"
+    conference_short: TCC
+    conference: "IEEE Transactions on Cloud Computing, 12, 762-776, <strong>Apr 2024</strong>."
+    summary: "Designs an open-API microservice architecture that delivers feature contribution explanations and XAI consistency metrics for cloud vision AI services without exposing model internals, with provenance collection for reproducibility."
+    doi: 10.1109/TCC.2024.3398609
+
+  - title: "A Trustworthy View on Explainable Artificial Intelligence Method Evaluation"
+    authors: "Li, D., Liu, Y., <strong>Huang, J.</strong>, &amp; Wang, Z."
+    conference_short: Computer
+    conference: "Computer, 56, 50-60, <strong>Apr 2023</strong>."
+    summary: "Examines XAI method evaluation from a trustworthiness perspective and proposes a multi-dimensional framework for selecting XAI methods that fit a given application."
+    doi: 10.1109/MC.2022.3233806
+
+conference:
+
+  - title: "Redundancy as the Shadow of Explainability: A Trade-Off Principle for AI-Intensive Systems"
+    authors: "Liu, Y., <strong>Huang, J.</strong>, Hamou-Lhadj, A., &amp; Li, Z."
+    conference_short: ICSE-NIER
+    conference: "Proceedings of the IEEE/ACM 48th International Conference on Software Engineering, New Ideas and Emerging Results (ICSE-NIER '26), 151-155, <strong>Jul 2026</strong>."
+    summary: "Argues that redundancy is the operational shadow of explainability, frames explainability, redundancy, and sustainability as interdependent quality attributes, and proposes a redundancy cost function and a reference architecture for redundancy-aware explainable systems."
+    doi: 10.1145/3786582.3786829
+
+  - title: "PROV-MLXOps: Towards Provenance-Based Machine Learning and Explainability Operations"
+    authors: "<strong>Huang, J.</strong>, &amp; Liu, Y."
+    conference_short: SOC4AI
+    conference: "2nd International Workshop on Service-Oriented Computing for AI Applications (SOC4AI 2025), co-located with ICSOC 2025, Shenzhen, China, <strong>2025</strong>. To appear in Service-Oriented Computing – ICSOC 2025 Workshops, Lecture Notes in Computer Science, vol. 16441, Springer."
+    summary: "Proposes a provenance-based MLXOps framework with eleven AI governance principles and a data provenance network; a case study uses an LLM as the provenance query engine to audit, explain, and verify MLX workflows."
+    # Accepted manuscript (authors' own build), not the publisher's Version of Record.
+    pdf: ./assets/files/prov-mlxops-soc4ai-2025.pdf
+    others: '<a href="https://soc4ai-at-icsoc-github-io.onrender.com/previous-editions#SOC4AI-2025" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Workshop</a>'
+
+  - title: "Guided AbsoluteGrad: Magnitude of Gradients Matters to Explanation’s Localization and Saliency"
+    authors: "<strong>Huang, J.</strong>, &amp; Liu, Y."
+    conference_short: Canadian AI
+    conference: "Proceedings of the Canadian Conference on Artificial Intelligence, <strong>May 2024</strong>."
+    summary: "Introduces Guided AbsoluteGrad, a gradient-based saliency method showing that the magnitude of gradients matters to the localization and saliency of explanations, with improved reliability over conventional gradient methods."
+    doi: 10.21428/594757db.2df690ff
+
+  - title: "Linking Team-level and Organization-level Governance in Machine Learning Operations through Explainable AI and Responsible AI Connector"
+    authors: "Neghawi, E., Wang, Z., <strong>Huang, J.</strong>, &amp; Liu, Y."
+    conference_short: COMPSAC
+    conference: "2023 IEEE 47th Annual Computers, Software, and Applications Conference (COMPSAC), 1223-1230, <strong>Jun 2023</strong>."
+    summary: "Proposes an architecture that links team-level and organization-level governance in MLOps through an explainable AI and responsible AI connector, aligning explainability and ethics across governance levels."
+    doi: 10.1109/COMPSAC57700.2023.00185
+
+  - title: "The Analysis and Development of an XAI Process on Feature Contribution Explanation"
+    authors: "<strong>Huang, J.</strong><sup>*</sup>, Wang, Z.<sup>*</sup>, Li, D., &amp; Liu, Y."
+    conference_short: Big Data
+    conference: "2022 IEEE International Conference on Big Data (Big Data), 5039-5048, <strong>Dec 2022</strong>."
+    summary: "Defines consistency metrics for feature contribution explanations under feature importance order and saliency maps, and builds an XAI process evaluated with twelve XAI methods on search ranking, code vulnerability detection, and image classification."
+    doi: 10.1109/BigData55660.2022.10020313

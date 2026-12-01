@@ -1,0 +1,85 @@
+/* Local overrides of the Minimal Light theme.
+   Loaded after the theme's stylesheets by _layouts/homepage.html. */
+
+/* Text links in the left column, one per line. */
+header .text-links a { display: block; }
+
+/* Theme button: a moon (light theme) or sun (dark theme) icon in the top right corner
+   of the page. It scrolls away with the page; on wide windows it stays in the corner. */
+.theme-toggle {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  padding: 6px;
+  border: 0;
+  background: none;
+  line-height: 0;
+  color: #999999;
+  cursor: pointer;
+}
+.theme-toggle:hover { color: #043361; }
+.theme-toggle .icon-sun { display: none; }
+html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+html[data-theme="dark"] .theme-toggle .icon-sun { display: inline; }
+
+/* Dark theme, switched on by the button (data-theme="dark" on <html>).
+   The colours are the ones the theme uses in its own dark mode
+   (the prefers-color-scheme blocks of its style.css and publications.css). */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --global-bg-color: #20212b;
+  --global-text-color: #dadbdf;
+  --global-theme-color: rgb(36, 150, 203);
+}
+html[data-theme="dark"] body { background-color: #20212b; color: #dadbdf; }
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] h3,
+html[data-theme="dark"] h4,
+html[data-theme="dark"] h5,
+html[data-theme="dark"] h6 { color: #3eb7f0; }
+html[data-theme="dark"] a { color: #3eb7f0; }
+html[data-theme="dark"] strong { color: #eeeff0; }
+html[data-theme="dark"] th,
+html[data-theme="dark"] dt { color: #3eb7f0; }
+html[data-theme="dark"] autocolor { color: #dadbdf; }
+html[data-theme="dark"] .publications ol.bibliography li .links a.btn { color: #ffffff; border-color: #ffffff; }
+/* Not covered by the theme's dark mode: link hover (the light value #069 is too dark here),
+   and the two things added by this site, the publication summary and the theme button. */
+html[data-theme="dark"] a:hover { color: #8fd6f7; }
+html[data-theme="dark"] .publications ol.bibliography li .links a.btn:hover { color: #8fd6f7; border-color: #8fd6f7; }
+html[data-theme="dark"] .publications ol.bibliography li .summary { color: #a3a6b1; }
+html[data-theme="dark"] .theme-toggle { color: #a3a6b1; }
+html[data-theme="dark"] .theme-toggle:hover { color: #ffffff; }
+
+/* Portrait as a rectangle with small rounded corners (the theme crops it to a circle).
+   The theme's 20px padding becomes a margin, because padding sits inside the rounded
+   edge and would leave the picture itself with square corners. All window widths. */
+.image.avatar { border-radius: 0; }
+.image.avatar img { border-radius: 6px; padding: 0; margin: 20px 0; height: auto; }
+
+/* Wide windows only. Below 1200px the theme's own rules apply unchanged.
+   Theme values: page 960px, left column 232px, content 650px, text 16px,
+   email 14px, portrait 45% of the left column (104px wide). */
+@media screen and (min-width: 1200px) {
+  .theme-toggle { position: fixed; top: 20px; right: 24px; }
+  .wrapper { width: 1140px; }
+  header { width: 280px; }
+  section { width: 800px; }
+  body { font-size: 18px; }
+  /* The theme sets these sizes in px or rem, so they do not follow the body size.
+     Each is the theme value times 18/16: 28px, 1.1rem, 12px, 11px. */
+  h1 { font-size: 32px; }
+  position { font-size: 20px; }
+  .publications ol.bibliography li .links a.btn { font-size: 13.5px; }
+  small { font-size: 12.5px; }
+  header email { font-size: 16px; }
+  .image.avatar img { width: 180px; }
+}
+
+/* The left column is fixed and does not scroll. With the 180px portrait its last line ends
+   about 610px from the top, so on wide but short windows the portrait is made smaller
+   (140px wide, 210px high) to keep the links below it on screen. */
+@media screen and (min-width: 1200px) and (max-height: 700px) {
+  .image.avatar img { width: 140px; }
+}

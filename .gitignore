@@ -1,4 +1,12 @@
-node_modules
-.yarn/*
-!.yarn/plugins
 .DS_Store
+
+# Jekyll build output and caches
+_site
+.sass-cache
+.jekyll-cache
+.jekyll-metadata
+vendor
+
+# Leftovers of the former Vue build (see branch archive/vue-site)
+node_modules
+.yarn
