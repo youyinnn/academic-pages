@@ -20,7 +20,8 @@ Recent work addresses the cost of these operations: a redundancy cost function a
 ## Education
 
 - May 2023 - Present, Fast-track Ph.D. in Electrical and Computer Engineering, [Concordia University](https://www.concordia.ca/), Montreal, Canada.
-- Sep 2021 - Apr 2023, Master of Applied Science in Electrical and Computer Engineering, [Concordia University](https://www.concordia.ca/), Montreal, Canada, supervised by Dr. [Yan Liu](https://www.concordia.ca/faculty/yan-liu.html).
+- Jan 2022 - Apr 2023, Master of Applied Science program in Electrical and Computer Engineering (fast-tracked to the Ph.D. program before completion), [Concordia University](https://www.concordia.ca/), Montreal, Canada, supervised by Dr. [Yan Liu](https://www.concordia.ca/faculty/yan-liu.html).
+- Sep 2021 - Dec 2021, Master of Engineering program in Electrical and Computer Engineering (transferred to the Master of Applied Science program), [Concordia University](https://www.concordia.ca/), Montreal, Canada.
 - Sep 2015 - Jun 2019, Bachelor of Engineering in Software Engineering, [South-Central Minzu University (SCM)](https://www.scuec.edu.cn/), Wuhan, China.
 
 {% include_relative _includes/publications.md %}
@@ -74,8 +75,7 @@ Duties: prepare follow-up tutorials and exercises, mark students' assignments, a
 
 ### SCM University
 
-Software Engineering Lab in Computer Science College
-
+Software Engineering Lab in Computer Science College<br>
 Member and Technical Leader of Java EE Group:
 
 - Sep 2016 - Feb 2019:
