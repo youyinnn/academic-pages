@@ -1,6 +1,6 @@
 # Site settings for the Minimal Light theme (https://github.com/yaoyao-liu/minimal-light).
 # The theme layout skips every field that is not set here. Fields it supports but that
-# are not set yet: github_link, linkedin, twitter,
+# are not set yet: github_link, twitter,
 # description, keywords, canonical.
 
 # Basic information
@@ -16,6 +16,7 @@ google_scholar: https://scholar.google.ca/citations?user=jvS_ViUAAAAJ&hl=en
 # Copy of cv_latex/output/cv.pdf. Replace the file by hand after each CV build.
 # The file name is the one the theme uses for its sample CV, so this file overrides the sample.
 cv_link: ./assets/files/curriculum_vitae.pdf
+linkedin: https://www.linkedin.com/in/junhuang96/
 
 # Images
 # 440x660 portrait (2:3), shown as a rectangle, 180px wide on wide windows (see assets/css/custom.css).
