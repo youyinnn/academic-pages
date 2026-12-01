@@ -3,13 +3,12 @@
 # Fields per entry (all optional except title):
 #   title             paper title
 #   authors           author list, HTML allowed
-#   conference_short  short venue name shown as a badge
+#   conference_short  short venue name shown as a badge before the title
 #   conference        full venue text, month and year (also used for journals), HTML allowed;
 #                     months use the same form as the Education list in index.md (e.g. Sep 2025)
 #   summary           one-sentence summary shown under the venue line
 #                     (same text as \pubsummary in cv_latex/sections/publications.tex)
 #   doi               DOI without the https://doi.org/ prefix, rendered as a button
-#   image             teaser image path, e.g. ./assets/img/paper.png
 #   pdf, code, page, bibtex   URLs, each rendered as a button
 #   notes             short highlighted remark, e.g. "Oral Presentation"
 #   others            raw HTML appended to the button row

@@ -72,7 +72,9 @@ Duties: prepare follow-up tutorials and exercises, mark students' assignments, a
   - Fall, COEN352, DATA STRUCTURES AND ALGORITHMS
   - Summer, COEN244, PROGRAMMING METHODOLOGY II
 
-### SCM University Software Engineering Lab in Computer Science College
+### SCM University
+
+Software Engineering Lab in Computer Science College
 
 Member and Technical Leader of Java EE Group:
 
