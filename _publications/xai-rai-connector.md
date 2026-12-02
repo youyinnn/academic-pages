@@ -83,7 +83,7 @@ The figure below shows the scenario from the second sub-phase on.
 Upper image: the ML pipeline phase is the entry point, and under the XAI techniques implementation brace, the input image goes through the approximation model and the XAI method to a masked image.
 Below these boxes are example images: a photo of a bird, a heat map, and the masked photo.
 Lower image: the brace ends above the cloud AI service, whose cloud AI models receive the masked image (upper arrow) and the input image (lower arrow, the line that runs under the example images).
-From the cloud AI models, arrows lead to the model prediction difference (under gathering and filtering), the results with XAI evaluation (under representation and API), and the decision process, which also receives an arrow from RAI policy enforcement and leads to the deployment phase.
+From the cloud AI models, an arrow leads to the model prediction difference (under gathering and filtering), from there to the results with XAI evaluation (under representation and API), and from there to the decision process, which also receives an arrow from RAI policy enforcement and leads to the deployment phase.
 The model type identification sub-phase is not drawn.
 &copy; 2023 IEEE.</figcaption>
 </figure>

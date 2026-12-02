@@ -106,8 +106,8 @@ The form below these panels, where the image, the model, and the explanation met
 </figure>
 
 A custom evaluation task monitors a deployed model on live data.
-It computes the accuracy per hour, and a sharp drop after the dataset is updated signals data drift: the incoming data no longer resemble the training data.
-In the paper's test, the accuracy is 71.79% and 71.13% on two versions of the ISIC2019 validation data and falls to 50.25% on a new version in which Gaussian noise is added to 3,000 of the 6,000 images to simulate a shift in the data.
+It computes the macro-averaged accuracy per hour, and a sharp drop after the dataset is updated signals data drift: the incoming data no longer resemble the training data.
+In the paper's test, the macro-averaged accuracy is 71.79% and 71.13% on two versions of the ISIC2019 validation data and falls to 50.25% on a new version in which Gaussian noise is added to 3,000 of the 6,000 images to simulate a shift in the data.
 
 After a model is delivered, the team usually releases the GPU servers that host the services to save the budget, and the provenance network shows which services each past pipeline used and the versions of their source code.
 Once those services are deployed again with the same IDs and versions, a user selects the pipeline in the provenance network and clicks Reproduce to run it again, as in the screenshot below.

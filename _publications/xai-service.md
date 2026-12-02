@@ -73,7 +73,7 @@ With these data, the provenance of two pipelines can be compared, and a pipeline
 ## Results
 
 The paper runs four scenarios, which use the ImageNet dataset and the vision services of Azure Cognitive Services, Google Vertex AI, and Amazon Rekognition.
-The explanations come from five methods based on class activation mapping (CAM), which are model-specific: they compute the saliency map from a layer of a convolutional neural network and its gradients.
+The explanations come from five methods based on class activation mapping (CAM), which are model-specific: they need access to the parameters or the layer contents of a convolutional neural network to compute the saliency map.
 The five are Grad-CAM, Grad-CAM++, EigenCAM, LayerCAM, and XGrad-CAM.
 ResNet is chosen as the approximation model, because it gives lower mean prediction change values than DenseNet.
 
