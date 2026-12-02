@@ -122,7 +122,7 @@ The data are two code vulnerability data sets for Java, the OWASP Benchmark and 
 Labels with less than 10% of the files are combined, which gives four labels for each data set.
 A code file has three features: comments, code body, and import packages.
 In the Juliet test cases, the description comments name the CWE type directly; this text is removed so that the model does not receive the label in its input.
-The question is which of them affects the model's decision most.
+The question is which of the three features affects the model's decision most.
 Four feature masking methods are compared: Preddiff (prediction difference analysis); Mean-Centroid Preddiff, which computes the contribution of a feature from the centroid of the clusters of prediction differences; Shapley Value; and SHAP.
 The table below gives the order of each method on each data set.
 

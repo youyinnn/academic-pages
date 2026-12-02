@@ -40,7 +40,7 @@ The redundancy cost of artifact *i* is
 
 <p class="formula">C<sub>r,i</sub> = U<sub>i</sub> &times; (&alpha; S<sub>i</sub> + &beta; R<sub>i</sub> + &gamma; M<sub>i</sub>)</p>
 
-U<sub>i</sub> = 1 &minus; E<sub>v,i</sub> is the under-utilization factor, derived from the explanatory value E<sub>v,i</sub> of the artifact, a normalized score that an explanation evaluation metric, such as the RCAP score used in the prototype below, gives the artifact.
+U<sub>i</sub> = 1 &minus; E<sub>v,i</sub> is the under-utilization factor, derived from the explanatory value E<sub>v,i</sub> of the artifact, a normalized value, for example the RCAP score used in the prototype below.
 S<sub>i</sub>, R<sub>i</sub>, and M<sub>i</sub> are the storage, retrieval or compute, and maintenance burdens, each normalized to the range from 0 to 1.
 &alpha;, &beta;, and &gamma; are weights that reflect organizational priorities and sum to 1.
 

@@ -11,11 +11,13 @@ My research covers explainable AI (XAI) and the operation and governance of mach
 
 **Explainable AI: methods and trustworthy evaluation.**
 I develop XAI methods and study how to evaluate them from a trustworthiness perspective.
-This includes Guided AbsoluteGrad, a gradient-based saliency map method (Canadian AI 2024); metrics for the consistency of feature contribution explanations, demonstrated with twelve XAI methods on search ranking, code vulnerability detection, and image classification (Big Data 2022); and consistency and runtime efficiency metrics for evaluating XAI methods (Computer 2023).
+The methods include Guided AbsoluteGrad, a gradient-based saliency map method.
+For evaluation, my work includes metrics for the consistency of feature contribution explanations and for the runtime efficiency of XAI methods.
+The consistency metrics are demonstrated with twelve XAI methods on search ranking, code vulnerability detection, and image classification.
 
 **AI governance of MLXOps: data provenance and sustainable operations.**
-I design service frameworks that orchestrate training, evaluation, explanation, and explanation-evaluation tasks, and that record data provenance so that workflows can be traced, audited, and verified (IEEE Access 2025, SOC4AI 2025).
-Recent work addresses the cost of these operations: a redundancy cost function and a reference architecture for redundancy-aware explainable systems (ICSE-NIER ’26).
+I design service frameworks that orchestrate training, evaluation, explanation, and explanation-evaluation tasks, and that record data provenance so that workflows can be traced, audited, and verified.
+My recent work addresses the cost of these operations with a redundancy cost function and a reference architecture for redundancy-aware explainable systems.
 
 ## Education
 
