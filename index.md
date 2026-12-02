@@ -11,7 +11,7 @@ My research covers explainable AI (XAI) and the operation and governance of mach
 
 **Explainable AI: methods and trustworthy evaluation.**
 I develop XAI methods and study how to evaluate them from a trustworthiness perspective.
-This includes Guided AbsoluteGrad, a gradient-based saliency method (Canadian AI 2024); consistency metrics for feature contribution explanations, evaluated with twelve XAI methods on search ranking, code vulnerability detection, and image classification (Big Data 2022); and a multi-dimensional framework for selecting XAI methods that fit a given application (Computer 2023).
+This includes Guided AbsoluteGrad, a gradient-based saliency map method (Canadian AI 2024); metrics for the consistency of feature contribution explanations, demonstrated with twelve XAI methods on search ranking, code vulnerability detection, and image classification (Big Data 2022); and consistency and runtime efficiency metrics for evaluating XAI methods (Computer 2023).
 
 **AI governance of MLXOps: data provenance and sustainable operations.**
 I design service frameworks that orchestrate training, evaluation, explanation, and explanation-evaluation tasks, and that record data provenance so that workflows can be traced, audited, and verified (IEEE Access 2025, SOC4AI 2025).
@@ -19,8 +19,9 @@ Recent work addresses the cost of these operations: a redundancy cost function a
 
 ## Education
 
-- May 2023 - Present, Fast-track Ph.D. in Electrical and Computer Engineering, [Concordia University](https://www.concordia.ca/), Montreal, Canada.
-- Jan 2022 - Apr 2023, Master of Applied Science program in Electrical and Computer Engineering (fast-tracked to the Ph.D. program before completion), [Concordia University](https://www.concordia.ca/), Montreal, Canada, supervised by Dr. [Yan Liu](https://www.concordia.ca/faculty/yan-liu.html).
+- May 2023 - Present, Fast-track Ph.D. in Electrical and Computer Engineering, [Concordia University](https://www.concordia.ca/), Montreal, Canada, supervised by Dr. [Yan Liu](https://www.concordia.ca/faculty/yan-liu.html).
+  Thesis (working title): Large-Scale Explainability for Machine Learning: From Explainability Operations to Explanation Quality in Model Selection.
+- Jan 2022 - Apr 2023, Master of Applied Science program in Electrical and Computer Engineering (fast-tracked to the Ph.D. program before completion), [Concordia University](https://www.concordia.ca/), Montreal, Canada.
 - Sep 2021 - Dec 2021, Master of Engineering program in Electrical and Computer Engineering (transferred to the Master of Applied Science program), [Concordia University](https://www.concordia.ca/), Montreal, Canada.
 - Sep 2015 - Jun 2019, Bachelor of Engineering in Software Engineering, [South-Central Minzu University (SCM)](https://www.scuec.edu.cn/), Wuhan, China.
 
@@ -34,25 +35,26 @@ Topics: explanation quality in model selection, LLM-based agents for explainable
 
 ## Public Talks
 
-- 2025 APSEC Tutorial: [Architecting Large-Scale Explainable AI (XAI) Software: Process, Pipeline, and Framework](https://conf.researchr.org/track/apsec-2025/apsec-2025-tutorials?#)
-- 2024 CASCON The 1st International Workshop on Observability and Explainability of AI Systems (OXAI'24): How do we efficiently integrate explainable AI (XAI) to help the deep learning of medical images?
-- 2024 Canadian AI Main Conference: Guided AbsoluteGrad: Magnitude of Gradients Matters to Explanation's Localization and Saliency
-- 2023 Canadian AI Responsible AI Track: The Analysis and Development of an XAI Process on Feature Contribution Explanation.
-- [2022 IEEE International Conference on Big Data (Big Data): The Analysis and Development of an XAI Process on Feature Contribution Explanation](https://www.youtube.com/watch?v=j8I9Neksq9E)
+- 2026 **Conference talk.** ICSE New Ideas and Emerging Results Track (ICSE-NIER): Redundancy as the Shadow of Explainability: A Trade-Off Principle for AI-Intensive Systems
+- 2025 **Tutorial.** APSEC (100 minutes; presenter, materials prepared with Yan Liu): [Architecting Large-Scale Explainable AI (XAI) Software: Process, Pipeline, and Framework](https://conf.researchr.org/track/apsec-2025/apsec-2025-tutorials?#)
+- 2025 **Workshop talk.** ICSOC, The 2nd International Workshop on Service-Oriented Computing for AI Applications (SOC4AI 2025): PROV-MLXOps: Towards Provenance-Based Machine Learning and Explainability Operations
+- 2024 **Workshop talk.** CASCON, The 1st International Workshop on Observability and Explainability of AI Systems (OXAI'24): How do we efficiently integrate explainable AI (XAI) to help the deep learning of medical images?
+- 2024 **Conference talk.** Canadian AI Main Conference: Guided AbsoluteGrad: Magnitude of Gradients Matters to Explanation's Localization and Saliency
+- 2023 **Conference talk.** Canadian AI Responsible AI Track: The Analysis and Development of an XAI Process on Feature Contribution Explanation
+- 2022 **Conference talk.** IEEE International Conference on Big Data (Big Data): [The Analysis and Development of an XAI Process on Feature Contribution Explanation](https://www.youtube.com/watch?v=j8I9Neksq9E)
 
 ## Honours & Awards
 
-- Feb 2024, Mitacs Business Strategy Internship Funding.
 - Sep 2023, Split Concordia University Doctoral Fellowship.
 - May 2023, Concordia University International Award of Excellence.
 - Jan 2022 - Present, Graduate research funding through the supervisor's NSERC Discovery Grant and Faculty Research Support.
 
-## Academic Services
+## Teaching Experience
 
 ### Concordia
 
 Teaching Assistant, Electrical and Computer Engineering Department, Gina Cody School, Jul 2022 - Present.
-Duties: prepare follow-up tutorials and exercises, mark students' assignments, and provide support for students' questions.
+Duties: prepare and lead weekly tutorials with hands-on exercises and demos (COEN 352, 424, 448, 6311), mark students' assignments, and provide support for students' questions.
 
 - 2026:
   - Fall, COEN244, PROGRAMMING METHODOLOGY II
@@ -73,6 +75,14 @@ Duties: prepare follow-up tutorials and exercises, mark students' assignments, a
   - Fall, COEN352, DATA STRUCTURES AND ALGORITHMS
   - Summer, COEN244, PROGRAMMING METHODOLOGY II
 
+## Academic Service
+
+- 2026, Emergency Program Committee Member, Full Paper Track, WSDM 2027.
+- 2026, Journal Reviewer, Knowledge and Information Systems.
+- 2025, Journal Reviewer, Molecular Therapy – Nucleic Acids.
+
+## Student Leadership
+
 ### SCM University
 
 Software Engineering Lab in Computer Science College<br>
@@ -88,3 +98,6 @@ Member and Technical Leader of Java EE Group:
 
 - Feb 2024 - Present, Full Stack Developer, SimWell Consulting & Technologies Inc., Montreal, Canada (Remote).
   Mitacs Internship from Feb 2024 to Nov 2024, part-time since then.
+- Jul 2020 - Nov 2020, Java Backend Software Engineer, Internship, Aleph Tech Co., Ltd., Shanghai, China.
+- Oct 2018 - Mar 2019, Java Backend Developer, Internship, DPE, eBay Engineering and Research Center Co., Ltd., Shanghai, China.
+- Jul 2018 - Sep 2018, Java Backend Developer, Internship, MIS Section, China UnionPay Merchant Services Co., Ltd. (China UMS), Wuhan, China.

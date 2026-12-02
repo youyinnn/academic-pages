@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+{% comment %}
+Detail page of one publication. One file in _publications/ produces one page at
+/publications/<file name>/. Title, authors, venue and links come from the entry in
+_data/publications.yml whose "id" equals the file name; the file itself holds the
+introduction and the figures.
+
+The page is two folders below the site root, so every path to assets starts with "../../".
+The theme button and its two scripts are the same as in _layouts/homepage.html:
+change them in both files.
+{% endcomment %}
+{% assign groups = "journal,conference" | split: "," %}
+{% for group in groups %}
+{% for link in site.data.publications[group] %}
+{% if link.id == page.slug %}{% assign pub = link %}{% endif %}
+{% endfor %}
+{% endfor %}
+<html lang="{{ site.lang | default: "en-US" }}">
+<head>
+<title>{{ pub.title | strip_html }} | {{ site.title }}</title>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="{{ pub.summary | strip_html | escape }}">
+
+<link rel="icon" href="{{ site.favicon | replace_first: './', '../../' }}" type="image/png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+{% if site.font == "Sans Serif" %}
+<link rel="stylesheet" href="../../assets/css/font_sans_serif.css">
+{% else %}
+<link rel="stylesheet" href="../../assets/css/font.css">
+{% endif %}
+<link rel="stylesheet" href="../../assets/css/style-no-dark-mode.css">
+<link rel="stylesheet" href="../../assets/css/publications-no-dark-mode.css">
+<link rel="stylesheet" href="../../assets/css/custom.css">
+<script>
+// Apply a saved dark theme before the page is painted.
+try {
+  if (localStorage.getItem('theme') === 'dark') {
+    document.documentElement.setAttribute('data-theme', 'dark');
+  }
+} catch (e) {}
+</script>
+
+</head>
+<body>
+<button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark theme" title="Switch to dark theme">
+<svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
+<svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+</button>
+<main class="pub-detail">
+
+<a class="back" href="../../#publications">&larr; {{ site.title }}</a>
+
+<h1>{{ pub.title }}</h1>
+<div class="meta">
+<div class="author">{{ pub.authors }}</div>
+<div class="periodical">{% if pub.conference_short %}<abbr class="badge">{{ pub.conference_short }}</abbr>{% endif %}<em>{{ pub.conference }}</em></div>
+<div class="links">
+{% if pub.doi %}
+<a href="https://doi.org/{{ pub.doi }}" class="btn" role="button" target="_blank" rel="noopener">DOI</a>
+{% endif %}
+{% if pub.pdf %}
+<a href="{{ pub.pdf | replace_first: './', '../../' }}" class="btn" role="button" target="_blank" rel="noopener">PDF</a>
+{% endif %}
+{% if pub.code %}
+<a href="{{ pub.code }}" class="btn" role="button" target="_blank" rel="noopener">Code</a>
+{% endif %}
+{% if pub.others %}
+{{ pub.others }}
+{% endif %}
+</div>
+</div>
+
+{{ content }}
+
+</main>
+<script>
+// Theme button: a moon in the light theme, a sun in the dark theme (switched in custom.css).
+// The tooltip names the theme a click switches to.
+(function () {
+  var root = document.documentElement;
+  var button = document.getElementById('theme-toggle');
+  function isDark() { return root.getAttribute('data-theme') === 'dark'; }
+  function showLabel() {
+    var text = isDark() ? 'Switch to light theme' : 'Switch to dark theme';
+    button.title = text;
+    button.setAttribute('aria-label', text);
+  }
+  button.addEventListener('click', function () {
+    var dark = !isDark();
+    if (dark) { root.setAttribute('data-theme', 'dark'); } else { root.removeAttribute('data-theme'); }
+    try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch (e) {}
+    showLabel();
+  });
+  showLabel();
+})();
+</script>
+</body>
+</html>
