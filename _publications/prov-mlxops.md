@@ -164,9 +164,13 @@ For future work, the paper states that the efficiency, accuracy, and robustness 
   title     = {PROV-MLXOps: Towards Provenance-Based Machine Learning and Explainability Operations},
   booktitle = {Service-Oriented Computing -- ICSOC 2025 Workshops},
   series    = {Lecture Notes in Computer Science},
+  volume    = {16441},
+  pages     = {164--176},
   publisher = {Springer},
-  year      = {2025},
-  note      = {2nd International Workshop on Service-Oriented Computing for AI Applications (SOC4AI 2025). To appear}
+  address   = {Singapore},
+  year      = {2027},
+  note      = {2nd International Workshop on Service-Oriented Computing for AI Applications (SOC4AI 2025)},
+  doi       = {10.1007/978-981-92-1766-3_14}
 }
 ```
 

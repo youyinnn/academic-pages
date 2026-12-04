@@ -66,10 +66,11 @@ conference:
     title: "PROV-MLXOps: Towards Provenance-Based Machine Learning and Explainability Operations"
     authors: "<strong>Huang, J.</strong>, &amp; Liu, Y."
     conference_short: SOC4AI
-    conference: "2nd International Workshop on Service-Oriented Computing for AI Applications (SOC4AI 2025), co-located with ICSOC 2025, Shenzhen, China, <strong>2025</strong>. To appear in Service-Oriented Computing – ICSOC 2025 Workshops, Lecture Notes in Computer Science, vol. 16441, Springer. [Workshop paper]"
+    conference: "2nd International Workshop on Service-Oriented Computing for AI Applications (SOC4AI 2025), co-located with ICSOC 2025, Shenzhen, China, <strong>2025</strong>. In Service-Oriented Computing – ICSOC 2025 Workshops, Lecture Notes in Computer Science, vol. 16441, 164-176, Springer. [Workshop paper]"
     summary: "Proposes a provenance-based MLXOps framework with eleven AI governance principles and a data provenance network; a case study shows how the network supports auditing, explaining, and verifying MLX workflows, with ChatGPT-5 as the query engine."
     # Accepted manuscript (authors' own build), not the publisher's Version of Record.
     pdf: ./assets/files/prov-mlxops-soc4ai-2025.pdf
+    doi: 10.1007/978-981-92-1766-3_14
     others: '<a href="https://soc4ai-at-icsoc-github-io.onrender.com/previous-editions#SOC4AI-2025" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Workshop</a>'
 
   - id: guided-absolutegrad
