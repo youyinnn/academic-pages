@@ -144,7 +144,7 @@ In RCAP, the variance guide alone or with absolute gradients gives the two highe
 
 ## Citation
 
-<details markdown="1">
+<details markdown="1" open>
 <summary>BibTeX</summary>
 
 ```bibtex

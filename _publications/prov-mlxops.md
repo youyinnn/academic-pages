@@ -155,7 +155,7 @@ For future work, the paper states that the efficiency, accuracy, and robustness 
 
 ## Citation
 
-<details markdown="1">
+<details markdown="1" open>
 <summary>BibTeX</summary>
 
 ```bibtex

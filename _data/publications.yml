@@ -54,6 +54,13 @@ journal:
 
 conference:
 
+  - id: saliency-agent
+    title: "Automating the Validation Gate for Saliency Maps in Model Selection with a Multimodal Agent"
+    authors: "<strong>Huang, J.</strong>, Liu, Y., &amp; Li, Z."
+    conference_short: CAIN
+    conference: "6th International Conference on AI Engineering – Software Engineering for AI (CAIN 2027), co-located with ICSE 2027, <strong>Apr 2027</strong>. [Accepted]"
+    summary: "Automates a manual step in choosing which image classifier to deploy: checking whether each candidate's saliency maps highlight the labeled object. A multimodal agent compares the maps of two candidates at a time, and the model it selects focuses more on the labeled object than the most accurate model does, with slightly lower classification performance."
+
   - id: redundancy-explainability
     title: "Redundancy as the Shadow of Explainability: A Trade-Off Principle for AI-Intensive Systems"
     authors: "Liu, Y., <strong>Huang, J.</strong>, Hamou-Lhadj, A., &amp; Li, Z."

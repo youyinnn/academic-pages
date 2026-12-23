@@ -97,7 +97,7 @@ The paper concludes that the connector provides a clear connection between the t
 
 ## Citation
 
-<details markdown="1">
+<details markdown="1" open>
 <summary>BibTeX</summary>
 
 ```bibtex

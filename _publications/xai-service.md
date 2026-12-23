@@ -130,7 +130,7 @@ To show that methods from other XAI frameworks can be integrated into the servic
 
 ## Citation
 
-<details markdown="1">
+<details markdown="1" open>
 <summary>BibTeX</summary>
 
 ```bibtex

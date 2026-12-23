@@ -183,7 +183,7 @@ Each blue shape shows the distribution of the distances and is wider where more 
 
 ## Citation
 
-<details markdown="1">
+<details markdown="1" open>
 <summary>BibTeX</summary>
 
 ```bibtex

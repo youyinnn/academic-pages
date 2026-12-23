@@ -121,7 +121,7 @@ The second is how redundancy-aware explainability aligns with legal, ethical, an
 
 ## Citation
 
-<details markdown="1">
+<details markdown="1" open>
 <summary>BibTeX</summary>
 
 ```bibtex

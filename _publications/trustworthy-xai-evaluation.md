@@ -123,7 +123,7 @@ When higher consistency and higher time efficiency cannot be achieved together, 
 
 ## Citation
 
-<details markdown="1">
+<details markdown="1" open>
 <summary>BibTeX</summary>
 
 ```bibtex

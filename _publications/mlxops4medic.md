@@ -128,7 +128,7 @@ The text in the panels is small: click the screenshot to open it at full size.</
 
 ## Citation
 
-<details markdown="1">
+<details markdown="1" open>
 <summary>BibTeX</summary>
 
 ```bibtex
