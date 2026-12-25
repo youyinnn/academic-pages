@@ -17,6 +17,13 @@
 
 journal:
 
+  - id: dual-assessment
+    title: "A Statistical Dual Assessment Framework to Explain Medical Image Augmentation on Long-Tailed Classification Task"
+    authors: "<strong>Huang, J.</strong>, &amp; Liu, Y."
+    conference_short: IEEE TAI
+    conference: "IEEE Transactions on Artificial Intelligence, <strong>Dec 2026</strong>. [Accepted]"
+    summary: "Proposes a statistical framework that assesses both the classification performance and the explanation quality of mix-based image augmentation on long-tailed medical image datasets. Changing the augmentation method or how often it is applied makes no practical difference to classification correctness, but it changes how noisy the saliency maps are and how well they localize on most datasets, and the configuration that is best for classification is rarely the best for explanations."
+
   - id: mlxops4medic
     title: "MLXOps4Medic: A Service Framework for Machine Learning and Explainability Operations in Medical Imaging AI Development"
     authors: "<strong>Huang, J.</strong>, &amp; Liu, Y."
@@ -37,7 +44,7 @@ journal:
   - id: xai-service
     title: "An Open API Architecture to Discover the Trustworthy Explanation of Cloud AI Services"
     authors: "Wang, Z., Liu, Y., &amp; <strong>Huang, J.</strong>"
-    conference_short: TCC
+    conference_short: IEEE TCC
     conference: "IEEE Transactions on Cloud Computing, 12, 762-776, <strong>Apr 2024</strong>."
     summary: "Designs an open-API XAI service with a microservice architecture that provides feature contribution explanations for cloud AI services without unfolding the network structure of the cloud models, evaluates model performance and XAI consistency, and collects provenance data for reproducibility."
     doi: 10.1109/TCC.2024.3398609
@@ -100,7 +107,7 @@ conference:
   - id: xai-process
     title: "The Analysis and Development of an XAI Process on Feature Contribution Explanation"
     authors: "<strong>Huang, J.</strong><sup>*</sup>, Wang, Z.<sup>*</sup>, Li, D., &amp; Liu, Y."
-    conference_short: Big Data
+    conference_short: IEEE BigData
     conference: "2022 IEEE International Conference on Big Data (Big Data), 5039-5048, <strong>Dec 2022</strong>."
     summary: "Defines metrics for the consistency of feature contribution explanations under feature importance order and saliency maps, and develops an XAI process demonstrated with twelve XAI methods on search ranking, code vulnerability detection, and image classification."
     doi: 10.1109/BigData55660.2022.10020313

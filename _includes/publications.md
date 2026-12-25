@@ -1,6 +1,6 @@
 <h2 id="publications">Publications</h2>
 
-<p>First or co-first author of 5 papers; co-author of 5. <sup>*</sup> Equal contribution.</p>
+<p>First or co-first author of 6 papers; co-author of 5. <sup>*</sup> Equal contribution.</p>
 
 {% comment %}
 Based on the Minimal Light theme (_includes/publications.md).

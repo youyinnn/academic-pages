@@ -31,9 +31,9 @@ My recent work addresses the cost of these operations with a redundancy cost fun
 
 ### Under Review
 
-Three manuscripts are under double-blind review at top-tier journals and conferences.
+Two manuscripts are under double-blind review at top-tier journals and conferences.
 Titles and venues are withheld until the reviews are complete.
-Topics: explanation quality in model selection, data augmentation for imbalanced medical imaging, and sustainable machine learning operations.
+Topics: explanation quality in model selection and sustainable machine learning operations.
 
 ## Public Talks
 
