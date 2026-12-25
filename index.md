@@ -5,7 +5,7 @@ layout: homepage
 ## About Me
 
 I am a Ph.D. candidate in Electrical and Computer Engineering at Concordia University.
-My research covers explainable AI (XAI) and the operation and governance of machine learning systems that produce explanations (MLXOps).
+My research covers explainable AI (XAI), the use of explanation quality in model selection, and the operation and governance of machine learning systems that produce explanations (MLXOps).
 
 ## Research Focus
 
@@ -14,6 +14,11 @@ I develop XAI methods and study how to evaluate them from a trustworthiness pers
 The methods include Guided AbsoluteGrad, a gradient-based saliency map method.
 For evaluation, my work includes metrics for the consistency of feature contribution explanations and for the runtime efficiency of XAI methods.
 The consistency metrics are demonstrated with twelve XAI methods on search ranking, code vulnerability detection, and image classification.
+
+**Explanation quality in model selection.**
+I study how to choose models by the quality of their explanations as well as by their classification performance.
+A statistical framework assesses both on the same training runs, and its results on medical images show that the best configuration for classification is rarely the best for explanations.
+In a model-selection component, a multimodal agent compares the saliency maps of candidate models on behalf of a human validator.
 
 **AI governance of MLXOps: data provenance and sustainable operations.**
 I design service frameworks that orchestrate training, evaluation, explanation, and explanation-evaluation tasks, and that record data provenance so that workflows can be traced, audited, and verified.
